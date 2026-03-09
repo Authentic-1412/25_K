@@ -1,0 +1,30 @@
+# Keil MDK Project files (User specific)
+*.bak
+*.dep
+*.py_obj
+*.uvgui.*
+
+
+# Build Output Directories (Standard)
+Listings/
+Objects/
+DebugConfig/
+
+# Compilation Artifacts
+*.txt
+*.lst
+*.m51
+*.map
+*.__i
+*.crf
+*.d
+*.o
+*.axf
+*.elf
+*.hex
+*.bin
+*.htm
+*.lnp
+*.sct
+*.build_log.htm
+*.scvd
